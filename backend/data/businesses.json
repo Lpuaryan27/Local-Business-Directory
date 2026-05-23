@@ -1,0 +1,203 @@
+[
+  {
+    "id": "b1",
+    "name": "The Green Bistro",
+    "category": "Restaurants",
+    "description": "Organic, farm-to-table dining experience with a modern twist. We serve fresh, seasonal dishes crafted by local chefs. Our menu features a wide selection of vegan, gluten-free, and traditional culinary delights designed to nourish your body and soul. Enjoy our garden seating!",
+    "address": "124 Oakwood Avenue, Downtown",
+    "phone": "(555) 123-4567",
+    "website": "https://greenbistro.example.com",
+    "email": "hello@greenbistro.example.com",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80",
+    "rating": 4.8,
+    "priceLevel": "$$",
+    "hours": {
+      "Monday": "11:00 AM - 10:00 PM",
+      "Tuesday": "11:00 AM - 10:00 PM",
+      "Wednesday": "11:00 AM - 10:00 PM",
+      "Thursday": "11:00 AM - 10:00 PM",
+      "Friday": "11:00 AM - 11:00 PM",
+      "Saturday": "10:00 AM - 11:00 PM",
+      "Sunday": "10:00 AM - 9:00 PM"
+    },
+    "featured": true,
+    "coordinates": {
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "reviews": [
+      {
+        "id": "r1_1",
+        "author": "Sophia Loren",
+        "rating": 5,
+        "title": "Absolutely delightful!",
+        "comment": "The food was incredibly fresh and full of flavor. The outdoor seating area feels like an urban oasis. Highly recommend the avocado tartare!",
+        "date": "2026-05-10"
+      },
+      {
+        "id": "r1_2",
+        "author": "Marcus Aurelius",
+        "rating": 4.5,
+        "title": "Great quality and service",
+        "comment": "Excellent farm-to-table standard. The service was a bit slow on a Friday night, but the taste of the wild mushroom risotto was worth the wait.",
+        "date": "2026-05-18"
+      }
+    ]
+  },
+  {
+    "id": "b2",
+    "name": "Apex Fitness & Gym",
+    "category": "Health & Fitness",
+    "description": "State-of-the-art training center offering group classes, personal training, and premium recovery services. Equipped with the latest strength training and cardio machines. Features a clean, motivating environment with professional certified trainers to help you reach your goals.",
+    "address": "402 Industrial Parkway, Sector 4",
+    "phone": "(555) 987-6543",
+    "website": "https://apexfitness.example.com",
+    "email": "info@apexfitness.example.com",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80",
+    "rating": 4.6,
+    "priceLevel": "$$$",
+    "hours": {
+      "Monday": "5:00 AM - 11:00 PM",
+      "Tuesday": "5:00 AM - 11:00 PM",
+      "Wednesday": "5:00 AM - 11:00 PM",
+      "Thursday": "5:00 AM - 11:00 PM",
+      "Friday": "5:00 AM - 10:00 PM",
+      "Saturday": "6:00 AM - 8:00 PM",
+      "Sunday": "7:00 AM - 6:00 PM"
+    },
+    "featured": true,
+    "coordinates": {
+      "lat": 40.7198,
+      "lng": -74.016
+    },
+    "reviews": [
+      {
+        "id": "r2_1",
+        "author": "Jordan Henderson",
+        "rating": 5,
+        "title": "Top tier equipment!",
+        "comment": "Best gym in town, hands down. Extremely clean locker rooms and the trainers actually know their stuff. Love the sauna too.",
+        "date": "2026-04-22"
+      },
+      {
+        "id": "r2_2",
+        "author": "Clara Oswald",
+        "rating": 4,
+        "title": "Excellent, but busy in the evenings",
+        "comment": "Love the HIIT classes here. It gets quite crowded around 6 PM, but that's expected. Good pricing packages.",
+        "date": "2026-05-02"
+      }
+    ]
+  },
+  {
+    "id": "b3",
+    "name": "Nirvana Spa & Wellness",
+    "category": "Beauty & Spa",
+    "description": "Escape the chaos and find your inner peace. Offering premium massages, facials, herbal hydrotherapy, and custom skincare treatments. Our tranquil sanctuary is designed to soothe your mind, rest your body, and revitalize your spirit using organic and natural oils.",
+    "address": "88 Serenity Lane, West Hills",
+    "phone": "(555) 456-7890",
+    "website": "https://nirvanaspa.example.com",
+    "email": "relax@nirvanaspa.example.com",
+    "image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80",
+    "rating": 4.9,
+    "priceLevel": "$$$",
+    "hours": {
+      "Monday": "Closed",
+      "Tuesday": "9:00 AM - 8:00 PM",
+      "Wednesday": "9:00 AM - 8:00 PM",
+      "Thursday": "9:00 AM - 8:00 PM",
+      "Friday": "9:00 AM - 9:00 PM",
+      "Saturday": "9:00 AM - 9:00 PM",
+      "Sunday": "10:00 AM - 6:00 PM"
+    },
+    "featured": true,
+    "coordinates": {
+      "lat": 40.7012,
+      "lng": -73.991
+    },
+    "reviews": [
+      {
+        "id": "r3_1",
+        "author": "Emilia Clarke",
+        "rating": 5,
+        "title": "A little slice of heaven!",
+        "comment": "Had the deep tissue massage and a hot stone facial. I left feeling completely reborn. Every detail is perfect, from the soft music to the calming tea they serve.",
+        "date": "2026-05-15"
+      }
+    ]
+  },
+  {
+    "id": "b4",
+    "name": "Nova Tech Hub",
+    "category": "Retail & Services",
+    "description": "Your ultimate destination for computing gear, smart home integrations, repairs, and custom PC builds. Our tech specialists are ready to diagnose, fix, or custom engineer your dream system. We stock official brands and offer comprehensive warranty services.",
+    "address": "704 Cyber Drive, Innovation District",
+    "phone": "(555) 234-5678",
+    "website": "https://novatech.example.com",
+    "email": "support@novatech.example.com",
+    "image": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=80",
+    "rating": 4.5,
+    "priceLevel": "$$",
+    "hours": {
+      "Monday": "9:00 AM - 7:00 PM",
+      "Tuesday": "9:00 AM - 7:00 PM",
+      "Wednesday": "9:00 AM - 7:00 PM",
+      "Thursday": "9:00 AM - 7:00 PM",
+      "Friday": "9:00 AM - 8:00 PM",
+      "Saturday": "10:00 AM - 6:00 PM",
+      "Sunday": "11:00 AM - 5:00 PM"
+    },
+    "featured": false,
+    "coordinates": {
+      "lat": 40.725,
+      "lng": -74.001
+    },
+    "reviews": [
+      {
+        "id": "r4_1",
+        "author": "Linus Torvalds",
+        "rating": 4,
+        "title": "Good parts selection",
+        "comment": "Had the exact mechanical switches and custom keycaps I was looking for. Knowledgeable staff, though lines can be a bit long during weekends.",
+        "date": "2026-05-05"
+      }
+    ]
+  },
+  {
+    "id": "b5",
+    "name": "Blue Ribbon Bakery",
+    "category": "Restaurants",
+    "description": "A family-owned bakery serving freshly baked sourdough breads, gourmet pastries, custom cakes, and artisanal coffee. Every morning, our bakers rise early to handcraft products using organic wheat and local dairy. Drop by for a fresh croissant and espresso!",
+    "address": "12 Pine Street, Old Town",
+    "phone": "(555) 890-1234",
+    "website": "https://blueribbonbakery.example.com",
+    "email": "orders@blueribbonbakery.example.com",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80",
+    "rating": 4.7,
+    "priceLevel": "$",
+    "hours": {
+      "Monday": "6:00 AM - 4:00 PM",
+      "Tuesday": "6:00 AM - 4:00 PM",
+      "Wednesday": "6:00 AM - 4:00 PM",
+      "Thursday": "6:00 AM - 4:00 PM",
+      "Friday": "6:00 AM - 6:00 PM",
+      "Saturday": "7:00 AM - 6:00 PM",
+      "Sunday": "7:00 AM - 2:00 PM"
+    },
+    "featured": false,
+    "coordinates": {
+      "lat": 40.709,
+      "lng": -74.009
+    },
+    "reviews": [
+      {
+        "id": "r5_1",
+        "author": "Paul Hollywood",
+        "rating": 5,
+        "title": "Outstanding crust and crumb!",
+        "comment": "The sourdough bread has the perfect tang and blistered crust. Their pain au chocolat is perfectly laminated. A local masterpiece.",
+        "date": "2026-05-20"
+      }
+    ]
+  }
+]

@@ -5,6 +5,7 @@ import {
   CheckCircle2, AlertCircle, Compass, ShieldAlert
 } from 'lucide-react';
 import './App.css';
+import heroImage from './assets/hero.png';
 
 const API_BASE = 'http://localhost:5000/api';
 
@@ -343,37 +344,44 @@ function App() {
           <div className="home-view">
             <section className="hero">
               <div className="hero-glow"></div>
-              <div className="container">
-                <h1>Discover the Soul of Your City</h1>
-                <p>Explore, rate, and connect with outstanding local shops, gourmet bistros, relaxing spas, and state-of-the-art wellness centers in your neighborhood.</p>
-                
-                {/* Search Bar */}
-                <form className="search-container glass" onSubmit={handleSearchSubmit}>
-                  <div className="search-input-wrapper">
-                    <Search className="search-icon" />
-                    <input 
-                      type="text" 
-                      className="search-input" 
-                      placeholder="What are you looking for? (e.g., Green Bistro, Yoga, Cafe)" 
-                      value={searchQuery}
-                      onChange={(e) => setSearchQuery(e.target.value)}
-                    />
-                  </div>
-                  <button type="submit" className="btn btn-teal">Find Directory</button>
-                </form>
-
-                {/* Categories Pills */}
-                <div className="categories-quick">
-                  {categories.map((cat) => (
-                    <div 
-                      key={cat.name} 
-                      className={`category-chip ${selectedCategory === cat.name ? 'active' : ''}`}
-                      onClick={() => handleCategorySelect(cat.name)}
-                    >
-                      <span>{cat.name}</span>
-                      <span className="category-count">{cat.count}</span>
+              <div className="container hero-split-container">
+                <div className="hero-content-left">
+                  <h1>Discover the Soul of Your City</h1>
+                  <p>Explore, rate, and connect with outstanding local shops, gourmet bistros, relaxing spas, and state-of-the-art wellness centers in your neighborhood.</p>
+                  
+                  {/* Search Bar */}
+                  <form className="search-container glass" onSubmit={handleSearchSubmit} style={{ width: '100%', margin: '0 0 32px 0' }}>
+                    <div className="search-input-wrapper">
+                      <Search className="search-icon" />
+                      <input 
+                        type="text" 
+                        className="search-input" 
+                        placeholder="What are you looking for? (e.g., Green Bistro, Yoga, Cafe)" 
+                        value={searchQuery}
+                        onChange={(e) => setSearchQuery(e.target.value)}
+                      />
                     </div>
-                  ))}
+                    <button type="submit" className="btn btn-teal">Find Directory</button>
+                  </form>
+
+                  {/* Categories Pills */}
+                  <div className="categories-quick" style={{ justifyContent: 'flex-start', margin: 0 }}>
+                    {categories.map((cat) => (
+                      <div 
+                        key={cat.name} 
+                        className={`category-chip ${selectedCategory === cat.name ? 'active' : ''}`}
+                        onClick={() => handleCategorySelect(cat.name)}
+                      >
+                        <span>{cat.name}</span>
+                        <span className="category-count">{cat.count}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+                <div className="hero-graphic-right">
+                  <div className="hero-image-glow-border">
+                    <img src={heroImage} alt="Local Directory Concept Graphic" className="hero-img-element" />
+                  </div>
                 </div>
               </div>
             </section>
